@@ -16,7 +16,7 @@ All data is fictional.
 
 | Project | Tools |
 |---|---|
-| [Monthly sales dashboard](https://github.com/Chand-01/monthly-sales-dashboard) ([live sheet](https://docs.google.com/spreadsheets/d/16iQvU4reF0kKb7cfBnGF0-07-U4IGPOfDWo_j78sB40/edit?usp=sharing)) | Google Sheets, Excel, Apps Script |
+| [Monthly sales dashboard](https://github.com/Chand-01/monthly-sales-dashboard) | Google Sheets, Excel, Apps Script |
 | [Monthly payroll sheet](https://github.com/Chand-01/monthly-payroll-sheet) | Excel, Google Sheets |
 | [Factory production and stock report](https://github.com/Chand-01/factory-production-stock-report) | Excel, Google Sheets |
 | [Messy data cleaning](https://github.com/Chand-01/messy-data-cleaning) | Python, Excel |
